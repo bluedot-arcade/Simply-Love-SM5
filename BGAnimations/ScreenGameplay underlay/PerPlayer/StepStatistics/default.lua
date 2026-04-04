@@ -10,6 +10,7 @@ local NoteFieldIsCentered = (GetNotefieldX(player) == _screen.cx)
 local stylename = GAMESTATE:GetCurrentStyle():GetName()
 
 if SL[pn].ActiveModifiers.DataVisualizations ~= "Step Statistics" then return end
+if GetLobbyState().inLobby then return end
 
 if (not IsUltraWide and stylename == "versus")
 	or (not ThemePrefs.Get("EnableTournamentMode") and

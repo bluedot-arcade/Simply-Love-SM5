@@ -9,6 +9,8 @@ local ShouldDisplayStatsForPlayer = function(player)
 end
 
 local ShouldDisplayStats = function()
+    if GetLobbyState().inLobby then return false end
+
     -- Only use this in Versus + Widescreen.
     if GAMESTATE:GetCurrentStyle():GetName() ~= "versus" or not IsUsingWideScreen() then
         return false
