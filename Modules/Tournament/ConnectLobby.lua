@@ -34,6 +34,8 @@ local Reconcile = function()
 		return
 	end
 	if lobby.inLobby and lobby.code == tournament.lobbyCode then
+		-- Joined from the game before the command came: still the tournament's lobby to leave.
+		joinedCode = tournament.lobbyCode
 		return
 	end
 	if not tournament.OnSongSelect() then
