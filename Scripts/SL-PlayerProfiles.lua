@@ -78,6 +78,11 @@ local permitted_profile_settings = {
 	HideEarlyDecentWayOffFlash     = "boolean",
 
 	----------------------------------
+	-- "Uncommon Modifiers"
+	-- OptionRows that appear in SL's third page of PlayerOptions
+	HideLightType        = "string",
+
+	----------------------------------
 	-- Profile Settings without OptionRows
 	-- these settings are saved per-profile, but are transparently managed by the theme
 	-- they have no player-facing OptionRows

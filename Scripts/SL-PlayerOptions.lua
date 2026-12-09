@@ -837,6 +837,17 @@ local Overrides = {
 		Values = { "Standard", "Surround", "Vertical" },
 	},
 	-------------------------------------------------------------------------
+	HideLightType = {
+		Values = { "NoHideLights", "HideAllLights", "HideMarqueeLights", "HideBassLights" },
+		SaveSelections = function(self, list, pn)
+			local mods, opts = GetModsAndPlayerOptions(pn)
+			for i, v in ipairs(self.Values) do
+				if list[i] then mods.HideLightType = v; break end
+			end
+			opts:HideLightSetting("HideLightType_" .. mods.HideLightType)
+		end,
+	},
+	-------------------------------------------------------------------------
 	ScreenAfterPlayerOptions = {
 		Values = function()
 			local choices = { "Gameplay", "Select Music", "Options2", "Options3"  }
