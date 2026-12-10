@@ -23,6 +23,7 @@ local PlayerDefaults = {
 				HideScore = false,
 				HideDanger = false,
 				HideComboExplosions = false,
+				HideLightType = "NoHideLights",
 
 				FlashMiss = false,
 				FlashWayOff = false,
